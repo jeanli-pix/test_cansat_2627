@@ -5296,10 +5296,6 @@
 		(at 353.06 181.61)
 		(uuid "9df6f4a0-b5d7-44fd-8e4c-2e5681661a2a")
 	)
-	(no_connect
-		(at 373.38 156.21)
-		(uuid "a622d1b1-5692-4427-a26f-c68dc7fb130a")
-	)
 	(wire
 		(pts
 			(xy 316.23 93.98) (xy 320.04 93.98)
@@ -7260,6 +7256,16 @@
 		)
 		(uuid "ff6e30da-991c-4173-b10a-082f9f5dc18e")
 	)
+	(label "LABEL"
+		(at 194.31 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7dc18a7-db3f-4f74-ba75-084ddae09eda")
+	)
 	(global_label "USART2_TX_CAM"
 		(shape input)
 		(at 152.4 71.12 0)
@@ -8387,6 +8393,17 @@
 				(justify right)
 			)
 		)
+	)
+	(hierarchical_label "LABEL HIERARCHIQUE"
+		(shape input)
+		(at 190.5 142.24 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a81d74fd-43a7-456f-b08b-8d81e124ac07")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -17558,6 +17575,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 373.38 156.21 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e903f761-dd37-42b3-a78d-2f3d214f202b")
+		(property "Reference" "#PWR071"
+			(at 379.73 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 373.634 153.67 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 373.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 373.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 373.38 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a105e737-3e36-4d12-8399-f7986e411458")
+		)
+		(instances
+			(project "Cansat_PCB_V3"
+				(path "/43b9f51a-edfb-48c9-aab9-a28c7efe9297"
+					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 69.85 233.68 270)
 		(mirror x)
@@ -18370,7 +18465,7 @@
 	)
 	(sheet
 		(at 250.19 229.87)
-		(size 24.13 3.81)
+		(size 33.02 16.51)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -18396,7 +18491,7 @@
 			)
 		)
 		(property "Sheetfile" "connectique_et_alimentation.kicad_sch"
-			(at 250.19 234.2646 0)
+			(at 250.19 246.9646 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18404,6 +18499,16 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "HIERARCHIQUE" input
+			(at 250.19 232.41 180)
+			(uuid "3292d894-4520-4418-bcc1-5a97a463111f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
