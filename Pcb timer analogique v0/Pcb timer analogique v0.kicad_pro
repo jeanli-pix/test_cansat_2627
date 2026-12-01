@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.2
         }
       },
       "diff_pair_dimensions": [
@@ -60,7 +60,12 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "starved_thermal|148410000|123500000|e499b081-ad1a-44c4-93b6-6152b36851f5|1be10878-cd3f-4116-90e1-e97dfdb98443|F.Cu",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -144,8 +149,8 @@
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_annular_width": 0.075,
+        "min_via_diameter": 0.45,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -230,7 +235,7 @@
           "drill": 0.0
         },
         {
-          "diameter": 0.6,
+          "diameter": 0.45,
           "drill": 0.3
         }
       ],
@@ -511,7 +516,7 @@
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.2,
         "tuning_profile": "",
-        "via_diameter": 0.6,
+        "via_diameter": 0.45,
         "via_drill": 0.3,
         "wire_width": 6
       }
@@ -527,7 +532,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "fab/",
       "specctra_dsn": "",
       "vrml": ""
     },
@@ -651,7 +656,7 @@
         "uuid": "8655f076-a537-47da-aa50-9e4810b54585"
       }
     ],
-    "used_designators": "#PWR22,#PWR25,J5",
+    "used_designators": "H1-8,#PWR2-3,#PWR10,#PWR23,#PWR26-29,J3,J6-7",
     "variants": []
   },
   "sheets": [
