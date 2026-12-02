@@ -57,6 +57,11 @@ Séance du 24/11/26 :
 - OnShape : Lou-Jane
 - KiCad : Iftene
 
+Séance du 01/12/26 :
+- PCB du timer analogique commandé
+- Tentative d'impression 3D du Tamagotchi
+- Suite OnShape CanSat
+
 Objectifs pour dans 3 semaines :
 - une V0 du Onshape
 - Code
