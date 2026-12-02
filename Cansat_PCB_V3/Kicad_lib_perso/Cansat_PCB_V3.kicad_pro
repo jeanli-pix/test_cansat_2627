@@ -65,8 +65,8 @@
           "min_thickness": 0.25,
           "pad_connection": 2,
           "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
-          "thermal_relief_spoke_width": 0.5
+          "thermal_relief_gap": 0.3,
+          "thermal_relief_spoke_width": 0.3
         }
       },
       "diff_pair_dimensions": [
@@ -908,8 +908,24 @@
       "Cansat_PCB_V3"
     ],
     [
-      "24409c25-a13b-4fce-aa43-db656a14ada4",
-      "connectique et alimentation"
+      "0eba8681-4919-4bf6-9a72-6d786690482e",
+      "Microcontroleur"
+    ],
+    [
+      "656a402c-bfc6-4bdf-b8d4-713fe84ab53f",
+      "Capteurs"
+    ],
+    [
+      "de1f28c7-1c7c-4e21-9433-db58c630c09f",
+      "Carte SD"
+    ],
+    [
+      "2cf4616b-3a55-4835-911d-06742f7f9ff1",
+      "Alimentation"
+    ],
+    [
+      "79165335-bdec-45e6-bf8e-27bb002006a7",
+      "Connecteurs"
     ]
   ],
   "text_variables": {},
