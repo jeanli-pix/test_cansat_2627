@@ -1,0 +1,65 @@
+================================================================================
+FLIGHT TELEMETRY REPORT: enseaTest2.csv
+================================================================================
+
+OVERALL STATISTICS
+--------------------------------------------------------------------------------
+Total Data Points:     4830
+Start Timestamp:       9.088 s
+End Timestamp:         1686.505 s
+Flight Duration:       1677.149 s
+Data Rate:             2.88 Hz
+
+ALTITUDE STATISTICS
+--------------------------------------------------------------------------------
+Starting Altitude:     nan m
+Maximum Altitude:      2.09 m
+Final Altitude:        -2.41 m
+Altitude Gain:         nan m
+
+VERTICAL SPEED STATISTICS
+--------------------------------------------------------------------------------
+Maximum Ascent Rate:   1.75 m/s
+Maximum Descent Rate:  -1.39 m/s
+
+GPS STATISTICS
+--------------------------------------------------------------------------------
+Average Satellites:    0.0
+Min Satellites:        0.0
+Max Satellites:        0.0
+No Fix (0 sats):       4829 (100.0%)
+Poor (1-3 sats):          0 (  0.0%)
+Good (4-5 sats):          0 (  0.0%)
+Excellent (6+ sats):      0 (  0.0%)
+
+BATTERY STATISTICS
+--------------------------------------------------------------------------------
+Starting Voltage:      nan V
+Ending Voltage:        7.41 V
+Voltage Drop:          nan V
+Average Voltage:       7.50 V
+
+SIGNAL QUALITY STATISTICS
+--------------------------------------------------------------------------------
+Average RSSI:          -54.4 dBm
+Min RSSI:              -103.0 dBm
+Max RSSI:              -33.0 dBm
+Average SNR:           -11.5 dB
+Min SNR:               -15.2 dB
+Max SNR:               3.5 dB
+Excellent (>=-60 dBm):  4168 ( 86.3%)
+Good (-60 to -80):      406 (  8.4%)
+Fair (-80 to -100):     250 (  5.2%)
+Poor (<-100 dBm):         6 (  0.1%)
+
+FLIGHT PHASE BREAKDOWN
+--------------------------------------------------------------------------------
+GO FOR LAUNCH  :    9.09s - 1686.51s  (1677.42s, 4829 packets)
+
+TEMPERATURE STATISTICS
+--------------------------------------------------------------------------------
+Minimum Temperature:   27.9 C
+Maximum Temperature:   37.3 C
+Average Temperature:   32.9 C
+
+================================================================================

@@ -1,0 +1,22 @@
+Rotation analysis saved to advanced_analysis_output/rotation_analysis.png
+Max rotation rate: 0.0 deg/s
+Average rotation rate: 0.0 deg/s
+GPS trajectory saved to advanced_analysis_output/gps_trajectory.png
+Total horizontal displacement: 5463892.9 m
+Signal analysis saved to advanced_analysis_output/signal_vs_altitude.png
+================================================================================
+ANOMALY DETECTION
+================================================================================
+
+Warning: Detected 4 data gaps
+
+Warning: Detected 1 large GPS jumps
+
+✅ No temperature spikes detected
+
+✅ No accelerometer saturation detected
+Energy analysis saved to advanced_analysis_output/energy_analysis.png
+Max potential energy: 10.25 J
+Max kinetic energy: 0.76 J
+KML file saved to advanced_analysis_output/flight_trajectory.kml
+Open this file in Google Earth to view 3D trajectory!
