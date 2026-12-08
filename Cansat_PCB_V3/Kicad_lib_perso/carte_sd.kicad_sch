@@ -2028,7 +2028,7 @@
 		(dnp no)
 		(uuid "08d13330-9b40-4142-b659-57d7d751125f")
 		(property "Reference" "TP7"
-			(at 84.582 43.434 0)
+			(at 82.804 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2039,7 +2039,7 @@
 			)
 		)
 		(property "Value" "TestPoint"
-			(at 88.392 41.148 0)
+			(at 80.772 37.846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

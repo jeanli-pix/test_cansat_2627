@@ -2509,7 +2509,7 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 166.37) (xy 69.85 166.37)
+			(xy 39.37 166.37) (xy 69.85 166.37)
 		)
 		(stroke
 			(width 0)
@@ -2609,7 +2609,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 73.66) (xy 130.81 73.66)
+			(xy 128.27 73.66) (xy 153.67 73.66)
 		)
 		(stroke
 			(width 0)
@@ -3059,7 +3059,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 93.98) (xy 80.01 93.98)
+			(xy 63.5 93.98) (xy 80.01 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3178,7 +3178,7 @@
 		(uuid "fc9919bb-5cfd-4fd6-a3b2-7a6445015bdc")
 	)
 	(label "IMU_RST"
-		(at 41.91 166.37 180)
+		(at 39.37 166.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3998,7 +3998,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 72.39 93.98 0)
+		(at 63.5 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4008,7 +4008,7 @@
 		(dnp no)
 		(uuid "1aafb716-bbff-4aee-b34a-886ec34807fd")
 		(property "Reference" "#PWR013"
-			(at 76.2 93.98 0)
+			(at 67.31 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4019,7 +4019,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 72.39 90.17 0)
+			(at 63.5 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4029,7 +4029,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 72.39 93.98 0)
+			(at 63.5 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4040,7 +4040,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 93.98 0)
+			(at 63.5 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4051,7 +4051,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 72.39 93.98 0)
+			(at 63.5 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5308,7 +5308,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 130.81 73.66 0)
+		(at 153.67 73.66 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5318,7 +5318,7 @@
 		(dnp no)
 		(uuid "5407341d-5d8a-4d58-b651-448396fb0037")
 		(property "Reference" "#PWR09"
-			(at 127 73.66 0)
+			(at 149.86 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5329,7 +5329,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 130.81 69.85 0)
+			(at 153.67 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5339,7 +5339,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 73.66 0)
+			(at 153.67 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5350,7 +5350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 73.66 0)
+			(at 153.67 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5361,7 +5361,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 130.81 73.66 0)
+			(at 153.67 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

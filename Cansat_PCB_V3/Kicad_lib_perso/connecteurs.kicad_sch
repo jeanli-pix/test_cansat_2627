@@ -2827,7 +2827,7 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 133.35) (xy 31.75 133.35)
+			(xy 30.48 133.35) (xy 52.07 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3886,7 +3886,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 31.75 133.35 0)
+		(at 52.07 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3896,7 +3896,7 @@
 		(dnp no)
 		(uuid "43f4f8c5-4fc6-45a7-8f12-721621ed579e")
 		(property "Reference" "#PWR056"
-			(at 38.1 133.35 0)
+			(at 58.42 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3907,7 +3907,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 137.16 0)
+			(at 52.07 137.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3917,7 +3917,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 133.35 0)
+			(at 52.07 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3928,7 +3928,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 133.35 0)
+			(at 52.07 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3939,7 +3939,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 133.35 0)
+			(at 52.07 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3984,7 +3984,8 @@
 			)
 		)
 		(property "Value" "BM07B-SRSS-TB"
-			(at 69.596 189.484 0)
+			(at 57.404 189.484 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
