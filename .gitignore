@@ -1,0 +1,32 @@
+# --- Fichiers temporaires / auto-générés par KiCad ---
+
+# Verrous d'ouverture (fichier ouvert dans KiCad)
+*.lck
+~*.lck
+
+# Sauvegardes automatiques
+*-backups/
+_restore_backup*/
+*.bak
+*-bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+
+# Historique local KiCad 9
+.history/
+
+# Préférences locales du projet (zoom, calques visibles, etc.)
+*.kicad_prl
+
+# Caches
+fp-info-cache
+*.cache
+\#auto_saved_files#
+
+# Sorties de simulation / divers
+*.sch-bak
+*.dsn
+*.ses
