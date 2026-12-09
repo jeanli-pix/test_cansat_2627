@@ -66,3 +66,8 @@ Objectifs pour dans 3 semaines :
 - une V0 du Onshape
 - Code
 - Deux PCBs terminés et commandés
+
+Séance du 08/12/26 :
+- PCB principal terminé?
+- Modification du Tamagotchi car V0 non imprimable
+- OnShape CanSat
