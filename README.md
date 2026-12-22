@@ -161,3 +161,43 @@ Soufflerie pas prête pour les tests
 
 L'écran de la station au sol ne s'allume pas. On pensait qu'il s'agissait d'un problème de court-circuit, cependant des tests ont été effectués avec notre carte avec écran de l'année dernière, donc le souci proviendrait de l'écran. On a également changé de nappe, mais le souci a persisté.
 
+
+
+Partie sur le PCB secondaire: 
+### Introduction:
+
+Afin de pouvoir remplir la mission 4: « Technologie historique », nous devons concevoir un timer pour le largage de l’astronaute avec un système entièrement analogique. C’est pourquoi, nous avons choisi de concevoir un deuxième PCB dont la fonction principale serait de détecter la chute du cansat, puis de générer un délai d’au moins 3 secondes avant d’envoyer un signal de commande à l’actionneur qui éjectera l’astronaute.
+
+### Choix des composants: 
+
+Pour concevoir ce PCB, nous avons choisi des composants en tenant compte de plusieurs contraintes: l'encombrement et leur fonctionnement entièrement analogique. 
+Voici les principaux éléments qui composent ce PCB secondaire:
+- ADXL335: Ce capteur est un accéléromètre 3 axes, il permet de mesurer les variations d'accélération afin de détecter la chute du Cansat. De plus, sa sortie analogique permet un traitement direct du signal sans programmation.
+MCP601: Ce composant est un amplificateur opérationnel / comparateur, il est utilisé pour le traitement et la comparaison des signaux analogiques, et il fonctionne avec une alimentation simple de 5 V, ce qui facilite son intégration dans le circuit. 
+- MMBT2222A: Polyvalent et compact, ce transistor permet de commuter les signaux de temporisation et d'apporter le courant nécessaire au relais sans surcharger les sorties des MCP601, tout en gagnant de la place sur le PCB. 
+- 1N4148WS: diode utilisée en commutation rapide sur la feuille du timer et en roue libre sur l'étage puissance, cette diode compacte sécurise la circulation des signaux et protège la commande du relais contre les surtensions.
+- G6K-2F-Y-DC5: relais 5 V double contact, choisi pour commuter la charge d'éjection en toute sécurité tout en isolant la partie analogique du circuit de puissance.
+  
+### Fonctionnement du circuit: 
+
+Le fonctionnement de la carte secondaire peut être décomposé en plusieurs étapes :
+- Détection : l'ADXL335 mesure les accélérations subies par le CanSat. Le signal obtenu est filtré puis traité par le MCP601 afin de détecter les conditions de déclenchement.
+- Mémorisation : une fois le déclenchement détecté, un circuit de mémorisation conserve cet état et autorise le lancement de la temporisation.
+- Temporisation : un circuit RC génère une rampe de tension qui évolue progressivement au cours du temps. Lorsque cette tension atteint un seuil de référence, la temporisation est considérée comme terminée. Le délai visé est d'environ 3,5 secondes.
+- Commande de l'éjection : à la fin de la temporisation, le signal obtenu commande un transistor MMBT2222A, qui active le relais et permet ainsi de déclencher le système d'éjection.
+  
+### Conception et réalisation du PCB:
+
+Le schéma électronique a été réalisé sous KiCad et organisé en plusieurs feuilles hierarchique afin de faciliter la conception et la compréhension du circuit.
+Avant de passer à la réalisation physique, plusieurs simulations ont été effectuées sous LTspice afin d'étudier le comportement des différents étages, notamment la détection et la temporisation. Ces simulations permettent de vérifier le fonctionnement théorique du circuit et d'ajuster certains paramètres avant la fabrication.
+Une fois le schéma établi, nous avons réalisé le placement des composants et le routage des pistes sous KiCad. Une attention particulière a été portée à l'organisation des différents étages et à l'encombrement de la carte.
+Le PCB et les composants ont ensuite été commandés. La prochaine étape consistera à effectuer la soudure des composants CMS, puis à procéder aux premiers essais afin de vérifier le bon fonctionnement de la carte.
+
+### Conclusion et état d'avancement:
+
+La conception du PCB secondaire a permis de mettre en place une solution de temporisation entièrement analogique, répondant à la contrainte imposée par la mission 4.
+À ce stade, le schéma électronique, les simulations principales et le routage du PCB ont été réalisés. La carte et les composants ont été commandés, mais la fabrication physique et les tests restent à effectuer.
+Les prochaines étapes seront donc la soudure des composants, la vérification des différentes fonctions électroniques et l'ajustement éventuel du circuit en fonction des résultats obtenus.
+
+
+
