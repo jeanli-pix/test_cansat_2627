@@ -173,7 +173,7 @@ Afin de pouvoir remplir la mission 4: « Technologie historique », nous devons 
 Pour concevoir ce PCB, nous avons choisi des composants en tenant compte de plusieurs contraintes: l'encombrement et leur fonctionnement entièrement analogique. 
 Voici les principaux éléments qui composent ce PCB secondaire:
 - ADXL335: Ce capteur est un accéléromètre 3 axes, il permet de mesurer les variations d'accélération afin de détecter la chute du Cansat. De plus, sa sortie analogique permet un traitement direct du signal sans programmation.
-MCP601: Ce composant est un amplificateur opérationnel / comparateur, il est utilisé pour le traitement et la comparaison des signaux analogiques, et il fonctionne avec une alimentation simple de 5 V, ce qui facilite son intégration dans le circuit. 
+- MCP601: Ce composant est un amplificateur opérationnel / comparateur, il est utilisé pour le traitement et la comparaison des signaux analogiques, et il fonctionne avec une alimentation simple de 5 V, ce qui facilite son intégration dans le circuit. 
 - MMBT2222A: Polyvalent et compact, ce transistor permet de commuter les signaux de temporisation et d'apporter le courant nécessaire au relais sans surcharger les sorties des MCP601, tout en gagnant de la place sur le PCB. 
 - 1N4148WS: diode utilisée en commutation rapide sur la feuille du timer et en roue libre sur l'étage puissance, cette diode compacte sécurise la circulation des signaux et protège la commande du relais contre les surtensions.
 - G6K-2F-Y-DC5: relais 5 V double contact, choisi pour commuter la charge d'éjection en toute sécurité tout en isolant la partie analogique du circuit de puissance.
@@ -183,7 +183,7 @@ MCP601: Ce composant est un amplificateur opérationnel / comparateur, il est ut
 Le fonctionnement de la carte secondaire peut être décomposé en plusieurs étapes :
 - Détection : l'ADXL335 mesure les accélérations subies par le CanSat. Le signal obtenu est filtré puis traité par le MCP601 afin de détecter les conditions de déclenchement.
 - Mémorisation : une fois le déclenchement détecté, un circuit de mémorisation conserve cet état et autorise le lancement de la temporisation.
-- Temporisation : un circuit RC génère une rampe de tension qui évolue progressivement au cours du temps. Lorsque cette tension atteint un seuil de référence, la temporisation est considérée comme terminée. Le délai visé est d'environ 3,5 secondes.
+- Temporisation : un circuit RC génère une rampe de tension qui évolue progressivement au cours du temps. Lorsque cette tension atteint un seuil de référence, la temporisation est considérée comme terminée.
 - Commande de l'éjection : à la fin de la temporisation, le signal obtenu commande un transistor MMBT2222A, qui active le relais et permet ainsi de déclencher le système d'éjection.
   
 ### Conception et réalisation du PCB:
