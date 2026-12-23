@@ -1,10 +1,11 @@
 # Document de pré cadrage CANSAT
-Equipe:
-Iftene CHERFI
-Jean-Bosco LINOT
-Lou-jane HARTMANN
-Lucie PANOSSIAN
-Florence JIN
+
+**Équipe :**
+* Iftene CHERFI
+* Jean-Bosco LINOT
+* Lou-Jane HARTMANN
+* Lucie PANOSSIAN
+* Florence JIN
 	
 **Période :** septembre 2026 – juillet 2027
 
@@ -66,7 +67,6 @@ Les durées entre les deadlines sont :
 	1 mois : juillet 2027 (largage des cansats)
 
 
----
 
 ## Calendrier
 
@@ -78,9 +78,8 @@ Les durées entre les deadlines sont :
 | Février 2027 | RCE2 (revue de conception) |
 | Mars 2027 | Présentation finale à l'école |
 | Juin 2027 | RCE3 (revue de qualification) |
-| Juillet 2027 | Largage des CanSats |
+| Juillet 2027 | Largage du CanSat |
 
----
 
 
 ## Contraintes : 
