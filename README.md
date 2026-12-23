@@ -3,21 +3,20 @@ Equipe:
 Iftene CHERFI
 Jean-Bosco LINOT
 Lou-jane HARTMANN
-Lucie Panossian
-Florence Jin
+Lucie PANOSSIAN
+Florence JIN
 	
-## Date : 
-*21 septembre 2026*
+**Période :** septembre 2026 – juillet 2027
 
 ## Introduction : 
 
-Le principe du CanSat repose sur l'idée de concevoir dans un volume réduit correspondant à une Canette de soda, une charge utile similaire à celle embarquée dans un Satellite. 
+Le principe du CanSat repose sur l'idée de concevoir dans un volume réduit correspondant à une Canette de soda, une charge utile similaire à celle embarquée dans un satellite. 
 
 Originellement de 33cL, ce volume peut être augmenté jusqu’à 1L. Tous les principaux systèmes d’un satellite, tels que l'alimentation, le dispositif de mesures et la télémesure, doivent être conçus et intégrés dans le volume réduit du CanSat.
 
 Le CanSat est largué à l'aide d'un drone ou autre dispositif similaire et réalise ses missions à partir du largage, pendant la descente et à l'atterrissage.
 
-L'objectif de la compétition CanSat France est de réaliser un CanSat capable d'exécuter les missions principales et secondaires définies chaque année
+L'objectif de la compétition CanSat France est de réaliser un CanSat capable d'exécuter les missions principales et secondaires définies chaque année.
 
 
 ## Mission principale (obligatoire)
@@ -43,20 +42,20 @@ Une validation de la mission libre doit être effectuée par les contrôleurs lo
 Dans le cadre de notre projet on aura donc à charge de concevoir un PCB. Une station sol sera développée, elle sera composée d’un écran et ainsi que d’un écran annexe de configuration.
 
 ### Software : 
-Notre PCB, conçu et fonctionnel, a donc comme objectif de programmer celui-ci en langage C. De plus, on devra programmer les deux écrans en python .
+Notre PCB, conçu et fonctionnel, a donc comme objectif de programmer celui-ci en langage C. De plus, on devra programmer les deux écrans en Python.
 
 ### Mécanique : 
-Afin de respecter les contraintes de la compétition, nous devons concevoir un fuselage aérodynamique et respectant le volume de 33 cl .
+Afin de respecter les contraintes de la compétition, nous devons concevoir un fuselage aérodynamique et respectant le volume de 33 cL.
 
-## Tâches :
-Concevoir le PCB : choisir les composants, faire le schéma KiCad
-Concevoir le fuselage du cansat : imprimer en 3D pour respecter l’objectif de rétrécissement 
-Effectuer plusieurs largages tests 
-Concevoir le timer du largage
-Configurer la mallette avec l’écran et l’écran annexe de configuration 
+## Tâches principales :
+* Concevoir le PCB : choisir les composants, faire le schéma KiCad
+* Concevoir le fuselage du cansat : imprimer en 3D pour respecter l’objectif de rétrécissement 
+* Effectuer plusieurs largages tests 
+* Concevoir le timer du largage
+* Configurer la mallette avec l’écran et l’écran annexe de configuration 
 
 ## Durée :
-La durée totale du projet est de 11 mois (Septembre 2026-Juillet 2027)
+La durée totale du projet est de 11 mois (Septembre 2026-Juillet 2027).
 Les durées entre les deadlines sont : 
 	2 mois : novembre 2026 (rce1, formation et rencontre avec les suiveurs du projet)
 	1 mois : 30 novembre 2026  (inscription et envoie du dossier de définition)
@@ -66,6 +65,22 @@ Les durées entre les deadlines sont :
 	3 mois : juin 2027 (rce3, revue de qualification)
 	1 mois : juillet 2027 (largage des cansats)
 
+
+---
+
+## Calendrier
+
+| Période | Jalon |
+| :--- | :--- |
+| Novembre 2026 | RCE1 (formation et rencontre avec les suiveurs) |
+| 30 novembre 2026 | Inscription et envoi du dossier de définition |
+| Décembre 2026 | Réunion de mi-projet à l'école |
+| Février 2027 | RCE2 (revue de conception) |
+| Mars 2027 | Présentation finale à l'école |
+| Juin 2027 | RCE3 (revue de qualification) |
+| Juillet 2027 | Largage des CanSats |
+
+---
 
 
 ## Contraintes : 
@@ -163,10 +178,10 @@ L'écran de la station au sol ne s'allume pas. On pensait qu'il s'agissait d'un 
 
 
 
-Partie sur le PCB secondaire: 
+## PCB secondaire (Timer analogique — Mission 4)
 ### Introduction:
 
-Afin de pouvoir remplir la mission 4: « Technologie historique », nous devons concevoir un timer pour le largage de l’astronaute avec un système entièrement analogique. C’est pourquoi, nous avons choisi de concevoir un deuxième PCB dont la fonction principale serait de détecter la chute du cansat, puis de générer un délai d’au moins 3 secondes avant d’envoyer un signal de commande à l’actionneur qui éjectera l’astronaute.
+Afin de répondre à la mission 4 (« Technologie historique »), nous avons conçu un timer pour le largage de l’astronaute avec un système entièrement analogique. Il est chargé de détecter la chute du CanSat, d'attendre au moins 3 secondes, puis de commander l'actionneur qui éjecte l'astronaute.
 
 ### Choix des composants: 
 
@@ -200,4 +215,8 @@ La conception du PCB secondaire a permis de mettre en place une solution de temp
 Les prochaines étapes seront donc la soudure des composants, la vérification des différentes fonctions électroniques et l'ajustement éventuel du circuit en fonction des résultats obtenus.
 
 
+## Fichiers 3D / Impression
 
+Pour afficher et exploiter les données reçues à la station au sol, nous avons voulu concevoir un boîtier en 3D, en forme de Tamagotchi. Il intègre deux petits PCBs : l’un est dédié à l’écran SBC-OLED01, et l’autre, au bouton, qui activera l'envoi des données à la station au sol.
+
+Les pièces mécaniques (coques, supports PCB, etc.) sont modélisées sous Onshape et exportées au format .stl.
