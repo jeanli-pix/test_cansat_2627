@@ -68,7 +68,7 @@ Les durées entre les deadlines sont :
 
 
 
-## Calendrier
+## Calendrier :
 
 | Période | Jalon |
 | :--- | :--- |
@@ -108,7 +108,7 @@ Les durées entre les deadlines sont :
 
 
 
-## Risques: 
+## Risques : 
 
 Risque d’écrasement lors des lancements de tests (limité à un seul voire 2 prototypes) 
  Délais de commandes des composants et des PCB
@@ -117,7 +117,7 @@ Problème de conception PCB détecté tard après la conception (ajoute un nouve
 Soufflerie pas prête pour les tests 
 
 
-## Problèmes rencontrés:
+## Problèmes rencontrés :
 
 L'écran de la station au sol ne s'allume pas. On pensait qu'il s'agissait d'un problème de court-circuit, cependant des tests ont été effectués avec notre carte avec écran de l'année dernière, donc le souci proviendrait de l'écran. On a également changé de nappe, mais le souci a persisté.
 
@@ -128,7 +128,7 @@ L'écran de la station au sol ne s'allume pas. On pensait qu'il s'agissait d'un 
 
 Afin de répondre à la mission 4 (« Technologie historique »), nous avons conçu un timer pour le largage de l’astronaute avec un système entièrement analogique. Il est chargé de détecter la chute du CanSat, d'attendre au moins 3 secondes, puis de commander l'actionneur qui éjecte l'astronaute.
 
-### Choix des composants: 
+### Choix des composants : 
 
 Pour concevoir ce PCB, nous avons choisi des composants en tenant compte de plusieurs contraintes: l'encombrement et leur fonctionnement entièrement analogique. 
 Voici les principaux éléments qui composent ce PCB secondaire:
@@ -138,7 +138,7 @@ Voici les principaux éléments qui composent ce PCB secondaire:
 - 1N4148WS: diode utilisée en commutation rapide sur la feuille du timer et en roue libre sur l'étage puissance, cette diode compacte sécurise la circulation des signaux et protège la commande du relais contre les surtensions.
 - G6K-2F-Y-DC5: relais 5 V double contact, choisi pour commuter la charge d'éjection en toute sécurité tout en isolant la partie analogique du circuit de puissance.
   
-### Fonctionnement du circuit: 
+### Fonctionnement du circuit : 
 
 Le fonctionnement de la carte secondaire peut être décomposé en plusieurs étapes :
 - Détection : l'ADXL335 mesure les accélérations subies par le CanSat. Le signal obtenu est filtré puis traité par le MCP601 afin de détecter les conditions de déclenchement.
@@ -146,22 +146,44 @@ Le fonctionnement de la carte secondaire peut être décomposé en plusieurs ét
 - Temporisation : un circuit RC génère une rampe de tension qui évolue progressivement au cours du temps. Lorsque cette tension atteint un seuil de référence, la temporisation est considérée comme terminée.
 - Commande de l'éjection : à la fin de la temporisation, le signal obtenu commande un transistor MMBT2222A, qui active le relais et permet ainsi de déclencher le système d'éjection.
   
-### Conception et réalisation du PCB:
+### Conception et réalisation du PCB :
 
 Le schéma électronique a été réalisé sous KiCad et organisé en plusieurs feuilles hierarchique afin de faciliter la conception et la compréhension du circuit.
 Avant de passer à la réalisation physique, plusieurs simulations ont été effectuées sous LTspice afin d'étudier le comportement des différents étages, notamment la détection et la temporisation. Ces simulations permettent de vérifier le fonctionnement théorique du circuit et d'ajuster certains paramètres avant la fabrication.
 Une fois le schéma établi, nous avons réalisé le placement des composants et le routage des pistes sous KiCad. Une attention particulière a été portée à l'organisation des différents étages et à l'encombrement de la carte.
 Le PCB et les composants ont ensuite été commandés. La prochaine étape consistera à effectuer la soudure des composants CMS, puis à procéder aux premiers essais afin de vérifier le bon fonctionnement de la carte.
 
-### Conclusion et état d'avancement:
+### Conclusion et état d'avancement :
 
 La conception du PCB secondaire a permis de mettre en place une solution de temporisation entièrement analogique, répondant à la contrainte imposée par la mission 4.
 À ce stade, le schéma électronique, les simulations principales et le routage du PCB ont été réalisés. La carte et les composants ont été commandés, mais la fabrication physique et les tests restent à effectuer.
 Les prochaines étapes seront donc la soudure des composants, la vérification des différentes fonctions électroniques et l'ajustement éventuel du circuit en fonction des résultats obtenus.
 
 
-## Fichiers 3D / Impression
+## Fichiers 3D/Impression
 
+### Fuselage et structure interne (CoconSat)
+...
+
+### Boîtier Tamagotchi
 Pour afficher et exploiter les données reçues à la station au sol, nous avons voulu concevoir un boîtier en 3D, en forme de Tamagotchi. Il intègre deux petits PCBs : l’un est dédié à l’écran SBC-OLED01, et l’autre, au bouton, qui activera l'envoi des données à la station au sol.
 
 Les pièces mécaniques (coques, supports PCB, etc.) sont modélisées sous Onshape et exportées au format .stl.
+
+
+## Station au sol
+
+### Mallette et matériel
+* Architecture : station intégrée dans une mallette avec un écran principal de suivi et un écran annexe de configuration.
+* Calcul : migration de la Raspberry Pi 4 (problèmes HDMI) vers la Raspberry Pi 5 (OS, Wi-Fi, SSH, VS Code).
+* Écran et câblage : réemploi de l'écran de l'ancienne station avec un nouveau câble (à re-valider en cas de persistance du défaut).
+
+### Interface logicielle (Python)
+* État d'avancement : première interface graphique en cours d'intégration (visualisation 3D, carte, courbes vitesse verticale/température/altitude, phases de vol, indicateur LoRa).
+* Reste à faire : connexion au flux radio réel du CanSat, tests de réception en conditions proches du vol et intégration complète sur la mallette.
+
+### Boîtier déporté Tamagotchi
+* Boîtier complémentaire en forme de Tamagotchi, intégrant deux petits PCB : l'un pour l'écran SBC-OLED01, l'autre pour le bouton de commande/envoi.
+
+### Dépannage/points ouverts
+* Lever l'ambiguïté sur l'affichage principal (confirmer si le réemploi de l'ancien écran avec nouveau câble résout définitivement le non-allumage observé lors des essais).
