@@ -162,6 +162,33 @@ La vitesse de descente est obtenue par calcul à l’aide de la formule suivant
 18 Ressources limitées donc nombre de prototypes limité.
 
 
+
+## Contraintes :
+
+| N° | Contrainte |
+| :--- | :--- |
+| 1 | Réalisation de la mission en moins de 5 min |
+| 2 | Masse du cansat inférieure à 1kg |
+| 3 | Le cansat est dans un volume de 80 mm sur 200 mm de haut |
+| 4 | Pas de déploiement ou d’émission radio avant l’ouverture du largueur |
+| 5 | Pas d’élément tranchant |
+| 6 | Pas de pyrotechnie ni de matière dangereuse |
+| 7 | Pression des systèmes pneumatiques limités à 10 bars |
+| 8 | Tension des systèmes électriques limitée à 30 V |
+| 9 | Autonomie électrique d’au moins 45 min |
+| 10 | En cas d’utilisation d’un fil résistif, celui-ci de ne doit pas pouvoir enflammé une feuille de papier |
+| 11 | Le cansat doit avoir un interrupteur d’alimentation générale accessible |
+| 12 | Le cansat doit avoir un interrupteur dédié et accessible pour le module télémétrie |
+| 13 | En cas de présence d’un séquenceur celui-ci doit être indépendant de l'expérience |
+| 14 | **Fréquences utilisables et puissances HF émises autorisées :**<br>• 433 MHz : max 10 mW<br>• 868.5–869.2 MHz : max 25 mW<br>• 869.4–869.65 MHz : max 500 mW<br>• 2.4 GHz : max 100 mW<br>• 5.8 GHz : max 25 mW<br>• 144–146 MHz : autorisée sous réserve de la présence d’un radioamateur licencié lors des émissions<br>• Émetteurs GSM du commerce conformes à la réglementation : autorisés<br>• **Interdiction :** la bande 868.0–868.5 MHz est interdite (allouée à la liaison entre le largueur et le sol) |
+| 15 | Le CanSat et éléments largués doivent descendre entre 3m/s et 15m/s. Tout élément éjecté doit être solidement relié à la fusée ou ralenti lors de sa chute dans les mêmes conditions que le Cansat. La vitesse de descente est obtenue par calcul à l’aide de la formule suivant |
+| 16 | La chaîne de récupération doit être capable de résister à une force de 20N |
+| 17 | Le CANSAT doit être compatible avec le largueur le jour J |
+| 18 | Ressources limitées donc nombre de prototypes limité. |
+
+
+
+
 ## Risques: 
 
 Risque d’écrasement lors des lancements de tests (limité à un seul voire 2 prototypes) 
